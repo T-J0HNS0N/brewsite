@@ -33,9 +33,9 @@ def home():
     # Pass image filenames to home.html so all 3 embedded images can be
     # rendered cleanly via url_for('static', filename='images/...').
     home_images = [
-        "brew1.jpg",
-        "brew2.jpg",
-        "brew3.jpg",
+        "brew1.jpeg",
+        "brew2.jpeg",
+        "brew3.jpeg",
     ]
     return render_template("home.html", images=home_images)
 

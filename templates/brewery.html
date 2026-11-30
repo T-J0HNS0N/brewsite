@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BrewSite - Brewery</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #ae8c35;
+            color: #333;
+        }
+        header {
+            background-color: #4b2e1e;
+            color: rgb(224, 238, 219);
+            padding: 25px;
+            text-align: center;
+        }
+        nav {
+            background-color: #2e1b12;
+            padding: 15px;
+            text-align: center;
+        }
+        nav a {
+            color: rgb(230, 246, 230);
+            margin: 15px;
+            text-decoration: none;
+        }
+        main {
+            padding: 30px;
+            text-align: center;
+        }
+        .brewery-images img {
+            width: 28%;
+            max-width: 400px;
+            min-width: 200px;
+            margin: 10px;
+            border-radius: 10px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Our Brewery</h1>
+    <p>Discover the Craft Behind BrewSite</p>
+</header>
+
+<nav>
+    <a href="/home">Home</a>
+    <a href="/brewery">Brewery</a>
+</nav>
+
+<main>
+    <h2>About Our Brewery</h2>
+
+    <p>
+        BrewSite celebrates the craft of brewing and the
+        creativity involved in producing unique beverages.
+        Explore our brewery and discover the brewing process.
+    </p>
+
+    <h2>Inside the Brewery</h2>
+
+    <div class="brewery-images">
+
+        <img src="{{ url_for('static', filename='images/brew1.jpeg') }}"
+             alt="Brewery image 1">
+
+        <img src="{{ url_for('static', filename='images/brew2.jpeg') }}"
+             alt="Brewery image 2">
+
+        <img src="{{ url_for('static', filename='images/brew3.jpeg') }}"
+             alt="Brewery image 3">
+
+    </div>
+</main>
+
+</body>
+</html>
